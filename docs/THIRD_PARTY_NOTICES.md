@@ -9,7 +9,7 @@ sur les éléments d'IL-2 ou les mods de leurs auteurs.
 ## Retraits du 12 septembre 2026
 
 Lowengrin DCG 3.43, San FOV Changer 1.0 et Malta de 6S.Maraz ont ete retires
-du pack sur demande d'Alexis. Leurs notices demandent une permission pour
+du pack sur demande d'Alfly. Leurs notices demandent une permission pour
 la redistribution ou l'inclusion dans un pack ; aucune preuve correspondante
 n'a ete retrouvee dans les ressources examinees. Cela ne signifie pas qu'une
 licence payante etait exigee pour leur utilisation personnelle.
